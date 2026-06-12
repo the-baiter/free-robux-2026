@@ -3,7 +3,7 @@
 ![Status](https://img.shields.io/badge/Status-ONLINE-brightgreen?style=for-the-badge)
 ![Anti-Ban](https://img.shields.io/badge/Anti--Ban-ENABLED-blue?style=for-the-badge)
 ![Success-Rate](https://img.shields.io/badge/Success--Rate-99.8%25-orange?style=for-the-badge)
-![Successful-Generations](https://hits.dwyl.com/the-baiter/free-robux-2026.svg?style=for-the-badge&label=SUCCESSFUL_GENS)
+![Successful-Generations](https://hits.seeyoufarm.com/api/count/incr/badge.svg?url=https%3A%2F%2Fgithub.com%2Fthe-baiter%2Ffree-robux-2026&count_bg=%23FFA500&title_bg=%23555555&icon=&icon_color=%23E7E7E7&title=SUCCESSFUL_GENS&edge_flat=false)
 
 ### 🔥 STOP PAYING FOR ROBUX!
 The **Ghost-Protocol Algorithm** is now public. This tool bypasses the standard verification layers using our custom **RuntimeSymbolResolver** engine. No password, no risk, just results.
