@@ -3,7 +3,7 @@
 > **[ANALYSIS]:** TARGET_IDENTIFIED
 > **[MOTIVATION]:** MAXIMUM_GREED
 > **[RESULT]:** TRAPPED_BY_A_URL
-> **[CASUALTIES]:** ![Casualties](https://hits.seeyoufarm.com/api/count/incr/badge.svg?url=https%3A%2F%2Fgithub.com%2Fthe-baiter%2Ffree-robux-2026-baited&count_bg=%23E41313&title_bg=%23555555&icon=&icon_color=%23E7E7E7&title=TOTAL_SIMULATION_CASUALTIES&edge_flat=false)
+> **[CASUALTIES]:** ![Casualties](https://hits.sh/github.com/the-baiter/free-robux-2026-baited.svg?label=TOTAL_SIMULATION_CASUALTIES&color=e41313)
 
 ---
 
