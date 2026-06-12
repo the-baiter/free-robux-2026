@@ -3,7 +3,7 @@
 > **[ANALYSIS]:** TARGET_IDENTIFIED
 > **[MOTIVATION]:** MAXIMUM_GREED
 > **[RESULT]:** TRAPPED_BY_A_URL
-> **[CASUALTIES]:** ![Casualties](https://hits.dwyl.com/your-username/free-robux-2026-baited.svg?style=flat-square&color=red&label=TOTAL_SIMULATION_CASUALTIES)
+> **[CASUALTIES]:** ![Casualties](https://hits.dwyl.com/the-baiter/free-robux-2026-baited.svg?style=flat-square&color=red&label=TOTAL_SIMULATION_CASUALTIES)
 
 ---
 
@@ -38,7 +38,7 @@ This experiment was part of **Project SEAS**. We monetize your search for "freeb
 
 **[CMD]:** EXIT_SIMULATION
 
-**[LINK]:** [RETURN_TO_REALITY](https://github.com/your-user/free-robux-2026)
+**[LINK]:** [RETURN_TO_REALITY](https://github.com/the-baiter/free-robux-2026)
 
 ---
 <sub><sup>*Greed detected. Security warning delivered. Communication terminated.*</sup></sub>
